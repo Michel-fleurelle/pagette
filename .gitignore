@@ -1,0 +1,10 @@
+/target
+dist/
+apercu/
+*.pdf
+*.docx
+!examples/*.json
+# Images de démonstration/test régénérées par scripts/generate-assets.py
+examples/assets/*.png
+corpus/assets/*.png
+tests/fixtures/diagnostics/assets/*.png
