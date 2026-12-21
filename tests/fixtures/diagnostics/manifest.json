@@ -1,0 +1,106 @@
+{
+  "fixtures": [
+    {
+      "code": "TABLE_OVERFLOW_X",
+      "defective": "table-overflow-x-defectueux.json",
+      "corrected": "table-overflow-x-corrige.json",
+      "safe_fix": true
+    },
+    {
+      "code": "TEXT_OVERFLOW",
+      "defective": "text-overflow-defectueux.json",
+      "corrected": "text-overflow-corrige.json",
+      "safe_fix": true
+    },
+    {
+      "code": "BLOCK_CLIPPED",
+      "defective": "block-clipped-defectueux.json",
+      "corrected": "block-clipped-corrige.json",
+      "safe_fix": false
+    },
+    {
+      "code": "HEADING_ORPHAN",
+      "defective": "heading-orphan-defectueux.json",
+      "corrected": "heading-orphan-corrige.json",
+      "safe_fix": true
+    },
+    {
+      "code": "WIDOW_ORPHAN_LINES",
+      "defective": "widow-orphan-lines-defectueux.json",
+      "corrected": "widow-orphan-lines-corrige.json",
+      "safe_fix": true
+    },
+    {
+      "code": "TABLE_HEADER_NOT_REPEATED",
+      "defective": "table-header-not-repeated-defectueux.json",
+      "corrected": "table-header-not-repeated-corrige.json",
+      "safe_fix": true
+    },
+    {
+      "code": "TABLE_ROW_SPLIT",
+      "defective": "table-row-split-defectueux.json",
+      "corrected": "table-row-split-corrige.json",
+      "safe_fix": true
+    },
+    {
+      "code": "COLUMN_IMBALANCE",
+      "defective": "column-imbalance-defectueux.json",
+      "corrected": "column-imbalance-corrige.json",
+      "safe_fix": true
+    },
+    {
+      "code": "PAGE_NEARLY_EMPTY",
+      "defective": "page-nearly-empty-defectueux.json",
+      "corrected": "page-nearly-empty-corrige.json",
+      "safe_fix": false
+    },
+    {
+      "code": "IMAGE_TOO_LARGE",
+      "defective": "image-too-large-defectueux.json",
+      "corrected": "image-too-large-corrige.json",
+      "safe_fix": true
+    },
+    {
+      "code": "IMAGE_LOW_RESOLUTION",
+      "defective": "image-low-resolution-defectueux.json",
+      "corrected": "image-low-resolution-corrige.json",
+      "safe_fix": false
+    },
+    {
+      "code": "CONTRAST_TOO_LOW",
+      "defective": "contrast-too-low-defectueux.json",
+      "corrected": "contrast-too-low-corrige.json",
+      "safe_fix": false
+    },
+    {
+      "code": "FONT_MISSING",
+      "defective": "font-missing-defectueux.json",
+      "corrected": "font-missing-corrige.json",
+      "safe_fix": false
+    },
+    {
+      "code": "GLYPH_MISSING",
+      "defective": "glyph-missing-defectueux.json",
+      "corrected": "glyph-missing-corrige.json",
+      "safe_fix": false
+    },
+    {
+      "code": "TOC_STALE",
+      "defective": "toc-stale-defectueux.json",
+      "corrected": "toc-stale-corrige.json",
+      "safe_fix": true
+    },
+    {
+      "code": "LINK_BROKEN",
+      "defective": "link-broken-defectueux.json",
+      "corrected": "link-broken-corrige.json",
+      "safe_fix": false
+    },
+    {
+      "code": "VARIABLE_UNRESOLVED",
+      "defective": "variable-unresolved-defectueux.json",
+      "corrected": "variable-unresolved-corrige.json",
+      "safe_fix": false
+    }
+  ]
+}
