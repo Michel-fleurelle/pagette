@@ -1,0 +1,406 @@
+{
+  "id": "listes-tableaux",
+  "metadata": {
+    "author": "pagette",
+    "lang": "fr",
+    "title": "Listes et tableaux pro pagette"
+  },
+  "schema": "pagette/0.1",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "id": "titre",
+          "level": 1,
+          "text": "Listes et tableaux pro",
+          "type": "heading"
+        },
+        {
+          "id": "intro",
+          "runs": [
+            {
+              "text": "Formats de numérotation, départ et reprise, liste à cocher, styles de tableau, bordures et fonds de cellule, alignement vertical et contenu riche en cellule : tout est modélisé, rendu en PDF, exporté en DOCX natif et audité."
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "id": "titre-numerotation",
+          "level": 2,
+          "text": "Numérotation",
+          "type": "heading"
+        },
+        {
+          "id": "liste-alpha",
+          "items": [
+            "Premier point en lettre minuscule suivie d'une parenthèse.",
+            "Deuxième point, même format.",
+            {
+              "items": [
+                "Sous-point un.",
+                "Sous-point deux."
+              ],
+              "text": "Troisième point, avec sous-points du même format."
+            }
+          ],
+          "numbering": "lower_alpha_paren",
+          "type": "list"
+        },
+        {
+          "id": "liste-depart",
+          "items": [
+            "Étape quatre : la numérotation démarre au numéro demandé.",
+            "Étape cinq.",
+            "Étape six."
+          ],
+          "numbering": "decimal",
+          "start": 4,
+          "type": "list"
+        },
+        {
+          "id": "reprise-texte",
+          "runs": [
+            {
+              "text": "Après un paragraphe d'interruption, la liste suivante reprend la numérotation là où elle s'était arrêtée, sans redéclarer le format."
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "continue": true,
+          "id": "liste-reprise",
+          "items": [
+            "Étape sept, reprise automatique.",
+            "Étape huit."
+          ],
+          "type": "list"
+        },
+        {
+          "id": "liste-multiniveau",
+          "items": [
+            {
+              "items": [
+                {
+                  "items": [
+                    "Point en chiffres romains minuscules.",
+                    "Autre point romain."
+                  ],
+                  "text": "Section du chapitre un."
+                },
+                "Seconde section du chapitre un."
+              ],
+              "text": "Chapitre un."
+            },
+            {
+              "items": [
+                "Section du chapitre deux."
+              ],
+              "text": "Chapitre deux."
+            }
+          ],
+          "levels": [
+            "decimal",
+            "lower_alpha_paren",
+            "lower_roman"
+          ],
+          "multilevel": true,
+          "type": "list"
+        },
+        {
+          "id": "liste-romaine",
+          "items": [
+            "Premier article en chiffres romains majuscules.",
+            "Deuxième article.",
+            "Troisième article."
+          ],
+          "numbering": "upper_roman",
+          "type": "list"
+        },
+        {
+          "id": "titre-cocher",
+          "level": 2,
+          "text": "Liste à cocher",
+          "type": "heading"
+        },
+        {
+          "checklist": true,
+          "id": "liste-cocher",
+          "items": [
+            {
+              "checked": true,
+              "text": "Modèle et schéma JSON à jour."
+            },
+            {
+              "checked": true,
+              "items": [
+                {
+                  "checked": true,
+                  "text": "Numérotation et cases visibles."
+                },
+                {
+                  "checked": false,
+                  "text": "Géométrie auditée sans faux positif."
+                }
+              ],
+              "text": "Rendu PDF vérifié."
+            },
+            {
+              "checked": false,
+              "text": "Export DOCX ouvert dans LibreOffice."
+            },
+            "Publication : seulement après le seuil de couverture."
+          ],
+          "type": "list"
+        },
+        {
+          "id": "titre-tableau",
+          "level": 2,
+          "text": "Tableau zébré et contenu riche",
+          "type": "heading"
+        },
+        {
+          "banded_rows": true,
+          "columns": [
+            {
+              "width": "36mm"
+            },
+            {
+              "width": "1fr"
+            },
+            {
+              "align": "right",
+              "vertical_align": "center",
+              "width": "30mm"
+            }
+          ],
+          "header": [
+            "Poste",
+            "Détail",
+            "Montant"
+          ],
+          "header_row": true,
+          "id": "tableau-principal",
+          "rows": [
+            [
+              "Conception",
+              {
+                "blocks": [
+                  {
+                    "id": "cellule-conception",
+                    "runs": [
+                      {
+                        "text": "Cadrage et maquette, avec les livrables suivants :"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "id": "cellule-livrables",
+                    "items": [
+                      "Maquette des écrans principaux.",
+                      "Guide de style du document."
+                    ],
+                    "type": "list"
+                  }
+                ]
+              },
+              {
+                "align": "right",
+                "background": "#fff3b0",
+                "borders": {
+                  "bottom": {
+                    "color": "#1a4d99",
+                    "style": "dashed",
+                    "width_pt": 1
+                  }
+                },
+                "text": "1 200 €"
+              }
+            ],
+            [
+              {
+                "blocks": [
+                  {
+                    "alt": "Bannière de démonstration",
+                    "id": "cellule-image",
+                    "src": "assets/banniere.png",
+                    "type": "image",
+                    "width_mm": 30
+                  }
+                ]
+              },
+              "Intégration du contenu riche : cette cellule voisine est volontairement plus haute que l'image et que le montant, pour montrer l'alignement vertical centré des cellules courtes sur la hauteur de la ligne.",
+              {
+                "align": "right",
+                "text": "900 €"
+              }
+            ],
+            [
+              "Recette",
+              {
+                "blocks": [
+                  {
+                    "columns": [
+                      {
+                        "width": "1fr"
+                      },
+                      {
+                        "align": "center",
+                        "width": "24mm"
+                      }
+                    ],
+                    "header": [
+                      "Étape",
+                      "État"
+                    ],
+                    "id": "tableau-imbrique",
+                    "rows": [
+                      [
+                        "Relecture",
+                        "Fait"
+                      ],
+                      [
+                        "Corrections",
+                        "En cours"
+                      ]
+                    ],
+                    "style": "minimal",
+                    "type": "table"
+                  }
+                ]
+              },
+              {
+                "align": "right",
+                "text": "1 300 €"
+              }
+            ],
+            [
+              "Total",
+              "",
+              "3 400 €"
+            ]
+          ],
+          "style": "banded",
+          "total_row": true,
+          "type": "table",
+          "vertical_align": "center"
+        },
+        {
+          "id": "titre-styles",
+          "level": 2,
+          "text": "Styles, bordures et fonds",
+          "type": "heading"
+        },
+        {
+          "columns": [
+            {
+              "width": "1fr"
+            },
+            {
+              "vertical_align": "bottom",
+              "width": "1fr"
+            }
+          ],
+          "header": [
+            "Style minimal",
+            "Fonds et bordures de cellule"
+          ],
+          "header_row": true,
+          "id": "tableau-minimal",
+          "rows": [
+            [
+              "Filets horizontaux seulement, ligne de titre soulignée d'un filet renforcé.",
+              {
+                "background": "#1a4d99",
+                "borders": {
+                  "bottom": {
+                    "color": "#b26a00",
+                    "style": "dotted",
+                    "width_pt": 1.5
+                  },
+                  "left": {
+                    "color": "#b26a00",
+                    "style": "dotted",
+                    "width_pt": 1.5
+                  },
+                  "right": {
+                    "color": "#b26a00",
+                    "style": "dotted",
+                    "width_pt": 1.5
+                  },
+                  "top": {
+                    "color": "#b26a00",
+                    "style": "dotted",
+                    "width_pt": 1.5
+                  }
+                },
+                "runs": [
+                  {
+                    "color": "#ffffff",
+                    "text": "Fond accentué, texte blanc"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "text": "Cellule courte alignée en bas de sa ligne.",
+                "vertical_align": "bottom"
+              },
+              "La cellule voisine, plus haute, rend l'alignement vertical bas visible : le texte court se pose sur la dernière ligne de la rangée plutôt qu'en haut de la cellule."
+            ]
+          ],
+          "style": "minimal",
+          "type": "table"
+        },
+        {
+          "borders": {
+            "inside_h": {
+              "color": "#5b6779",
+              "style": "dashed",
+              "width_pt": 0.5
+            }
+          },
+          "columns": [
+            {
+              "background": "#eef3fa",
+              "width": "52mm"
+            },
+            {
+              "width": "1fr"
+            }
+          ],
+          "header": [
+            "Style plain, titre non accentué",
+            "Bordures déclarées"
+          ],
+          "header_row": false,
+          "id": "tableau-plain",
+          "rows": [
+            [
+              "Fond de colonne",
+              "Aucune bordure du style, seuls les filets horizontaux internes déclarés en pointillés."
+            ],
+            [
+              "Seconde ligne",
+              "Le fond de colonne prime sur le zébrage, le fond de cellule prime sur tout."
+            ]
+          ],
+          "style": "plain",
+          "type": "table"
+        },
+        {
+          "id": "conclusion",
+          "runs": [
+            {
+              "text": "Chaque fonctionnalité de cette page est testée : validation localisée, géométrie mesurée, structure OOXML assertée et conversion LibreOffice dans la démo M4.6."
+            }
+          ],
+          "type": "paragraph"
+        }
+      ],
+      "id": "main"
+    }
+  ],
+  "theme": "rapport"
+}
