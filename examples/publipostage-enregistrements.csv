@@ -1,0 +1,4 @@
+id;client;ville;formule;quantite;prix_unitaire;remise;date_evenement;heure;confirme;complement
+aicha-bello;Aïcha Bello;Cotonou;Pro;3;15 000 FCFA;0,1;24/12/2026;09:30;oui;Accès par la cour intérieure.
+marc-dossou;Marc Dossou;Porto-Novo;Premium;12;20 000;0,15;15/01/2027;10:00;oui;
+sara-n-diaye;Sara N'Diaye;Abomey-Calavi;Essentiel;1;9 000;0;02/02/2027;09:30;non;
