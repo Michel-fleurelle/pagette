@@ -1,0 +1,206 @@
+{
+  "schema": "pagette/0.1",
+  "id": "exemple-complet",
+  "metadata": {
+    "title": "Exemple complet pagette",
+    "lang": "fr",
+    "author": "pagette"
+  },
+  "page": {
+    "size": "A4",
+    "margins_mm": {
+      "top": 20,
+      "right": 18,
+      "bottom": 20,
+      "left": 18
+    }
+  },
+  "theme": "cours",
+  "sections": [
+    {
+      "id": "corps",
+      "header": {
+        "text": "Exemple complet"
+      },
+      "footer": {
+        "text": "{page}/{pages}"
+      },
+      "blocks": [
+        {
+          "id": "titre",
+          "type": "heading",
+          "level": 1,
+          "text": "Exemple complet"
+        },
+        {
+          "id": "sommaire",
+          "type": "toc",
+          "depth": 2
+        },
+        {
+          "id": "s1",
+          "type": "heading",
+          "level": 2,
+          "text": "Texte riche et listes"
+        },
+        {
+          "id": "p1",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Gras "
+            },
+            {
+              "text": "important",
+              "bold": true
+            },
+            {
+              "text": ", italique "
+            },
+            {
+              "text": "doux",
+              "italic": true
+            },
+            {
+              "text": ", code "
+            },
+            {
+              "text": "pagette audit",
+              "code": true
+            },
+            {
+              "text": ", lien "
+            },
+            {
+              "text": "externe",
+              "link": "https://example.org"
+            },
+            {
+              "text": " et renvoi "
+            },
+            {
+              "text": "au titre",
+              "link": "#titre"
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "id": "liste",
+          "type": "list",
+          "items": [
+            {
+              "text": "Premier point",
+              "items": [
+                "Sous-point A",
+                "Sous-point B"
+              ]
+            },
+            "Deuxième point"
+          ]
+        },
+        {
+          "id": "s2",
+          "type": "heading",
+          "level": 2,
+          "text": "Image et colonnes"
+        },
+        {
+          "id": "img",
+          "type": "image",
+          "src": "assets/banniere.png",
+          "alt": "Bannière bleue de démonstration",
+          "caption": "Figure 1 — bannière générée pour l'exemple.",
+          "width_mm": 80
+        },
+        {
+          "id": "cols",
+          "type": "columns",
+          "count": 2,
+          "blocks": [
+            {
+              "id": "col-a",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Première colonne : le texte coule dans la colonne, puis passe à la suivante quand elle est pleine. Ce bloc sert à démontrer la géométrie des blocs imbriqués."
+                }
+              ]
+            },
+            {
+              "id": "cols-saut",
+              "type": "column_break"
+            },
+            {
+              "id": "col-b",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Seconde colonne : chaque bloc imbriqué garde son identifiant stable et sa boîte englobante mesurée."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "note",
+          "type": "callout",
+          "kind": "note",
+          "text": "Encadré de note : les diagnostics parlent en identifiants de blocs, jamais en numéros de ligne."
+        },
+        {
+          "id": "saut",
+          "type": "page_break"
+        },
+        {
+          "id": "s3",
+          "type": "heading",
+          "level": 2,
+          "text": "Tableau fusionné"
+        },
+        {
+          "id": "tab",
+          "type": "table",
+          "columns": [
+            {
+              "width": "60mm"
+            },
+            {
+              "width": "1fr"
+            },
+            {
+              "width": "40mm",
+              "align": "right"
+            }
+          ],
+          "header": [
+            "Produit",
+            "Description",
+            "Prix"
+          ],
+          "rows": [
+            [
+              {
+                "text": "Offre groupée",
+                "colspan": 2
+              },
+              "5 500"
+            ],
+            [
+              "Planner",
+              "36 pages",
+              "3 000"
+            ],
+            [
+              "Kit",
+              "Modèles éditables",
+              "2 500"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
