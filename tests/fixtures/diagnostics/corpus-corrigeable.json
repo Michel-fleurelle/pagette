@@ -1,0 +1,478 @@
+{
+  "schema": "pagette/0.1",
+  "id": "corpus-corrigeable",
+  "version": 1,
+  "metadata": {
+    "title": "corpus-corrigeable",
+    "lang": "fr"
+  },
+  "page": {
+    "size": "A4",
+    "margins_mm": {
+      "top": 18,
+      "right": 18,
+      "bottom": 18,
+      "left": 18
+    }
+  },
+  "theme": "rapport",
+  "sections": [
+    {
+      "id": "main",
+      "blocks": [
+        {
+          "id": "titre",
+          "type": "heading",
+          "level": 1,
+          "text": "Rapport combiné"
+        },
+        {
+          "id": "sommaire",
+          "type": "toc",
+          "title": "Sommaire",
+          "depth": 2,
+          "entries": [
+            {
+              "block": "s1",
+              "title": "Ancien titre",
+              "page": 9
+            }
+          ]
+        },
+        {
+          "id": "s1",
+          "type": "heading",
+          "level": 2,
+          "text": "Résultats"
+        },
+        {
+          "id": "intro",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. "
+            }
+          ]
+        },
+        {
+          "id": "alerte",
+          "type": "callout",
+          "kind": "note",
+          "runs": [
+            {
+              "text": "Identifiant technique : "
+            },
+            {
+              "text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+              "code": true
+            }
+          ]
+        },
+        {
+          "id": "ventes",
+          "type": "table",
+          "columns": [
+            {
+              "width": "80mm"
+            },
+            {
+              "width": "55mm"
+            },
+            {
+              "width": "65mm"
+            }
+          ],
+          "header": [
+            {
+              "text": "Région"
+            },
+            {
+              "text": "Ventes"
+            },
+            {
+              "text": "Écart"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "Nord"
+              },
+              {
+                "text": "1 240"
+              },
+              {
+                "text": "+4 %"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "img",
+          "type": "image",
+          "src": "assets/grande.png",
+          "alt": "Bannière",
+          "width_mm": 220
+        },
+        {
+          "id": "s2",
+          "type": "heading",
+          "level": 2,
+          "text": "Inventaire"
+        },
+        {
+          "id": "inventaire",
+          "type": "table",
+          "columns": [
+            {
+              "width": "87mm"
+            },
+            {
+              "width": "87mm"
+            }
+          ],
+          "header": [
+            {
+              "text": "Article"
+            },
+            {
+              "text": "Quantité"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "Ligne 1"
+              },
+              {
+                "text": "Valeur 1"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 2"
+              },
+              {
+                "text": "Valeur 2"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 3"
+              },
+              {
+                "text": "Valeur 3"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 4"
+              },
+              {
+                "text": "Valeur 4"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 5"
+              },
+              {
+                "text": "Valeur 5"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 6"
+              },
+              {
+                "text": "Valeur 6"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 7"
+              },
+              {
+                "text": "Valeur 7"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 8"
+              },
+              {
+                "text": "Valeur 8"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 9"
+              },
+              {
+                "text": "Valeur 9"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 10"
+              },
+              {
+                "text": "Valeur 10"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 11"
+              },
+              {
+                "text": "Valeur 11"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 12"
+              },
+              {
+                "text": "Valeur 12"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 13"
+              },
+              {
+                "text": "Valeur 13"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 14"
+              },
+              {
+                "text": "Valeur 14"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 15"
+              },
+              {
+                "text": "Valeur 15"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 16"
+              },
+              {
+                "text": "Valeur 16"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 17"
+              },
+              {
+                "text": "Valeur 17"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 18"
+              },
+              {
+                "text": "Valeur 18"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 19"
+              },
+              {
+                "text": "Valeur 19"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 20"
+              },
+              {
+                "text": "Valeur 20"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 21"
+              },
+              {
+                "text": "Valeur 21"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 22"
+              },
+              {
+                "text": "Valeur 22"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 23"
+              },
+              {
+                "text": "Valeur 23"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 24"
+              },
+              {
+                "text": "Valeur 24"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 25"
+              },
+              {
+                "text": "Valeur 25"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 26"
+              },
+              {
+                "text": "Valeur 26"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 27"
+              },
+              {
+                "text": "Valeur 27"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 28"
+              },
+              {
+                "text": "Valeur 28"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 29"
+              },
+              {
+                "text": "Valeur 29"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 30"
+              },
+              {
+                "text": "Valeur 30"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 31"
+              },
+              {
+                "text": "Valeur 31"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 32"
+              },
+              {
+                "text": "Valeur 32"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 33"
+              },
+              {
+                "text": "Valeur 33"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 34"
+              },
+              {
+                "text": "Valeur 34"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 35"
+              },
+              {
+                "text": "Valeur 35"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 36"
+              },
+              {
+                "text": "Valeur 36"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 37"
+              },
+              {
+                "text": "Valeur 37"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 38"
+              },
+              {
+                "text": "Valeur 38"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 39"
+              },
+              {
+                "text": "Valeur 39"
+              }
+            ],
+            [
+              {
+                "text": "Ligne 40"
+              },
+              {
+                "text": "Valeur 40"
+              }
+            ]
+          ],
+          "repeat_header": false
+        },
+        {
+          "id": "conclusion",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
