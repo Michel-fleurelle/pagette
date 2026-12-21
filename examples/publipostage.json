@@ -1,0 +1,88 @@
+{
+  "schema": "pagette/0.1",
+  "id": "publipostage",
+  "version": 1,
+  "metadata": {
+    "title": "Confirmation pour {{client}}",
+    "author": "pagette",
+    "subject": "Publipostage : variables typées, champs et fusion",
+    "keywords": ["publipostage", "variables", "champs"],
+    "lang": "fr"
+  },
+  "theme": "lettre",
+  "variables": [
+    {"name": "client", "type": "text", "required": true, "description": "Nom du destinataire"},
+    {"name": "ville", "type": "text", "default": "Cotonou"},
+    {"name": "formule", "type": "text", "default": "Pro", "choices": ["Essentiel", "Pro", "Premium"]},
+    {"name": "quantite", "type": "integer", "required": true, "min": 1, "max": 1000},
+    {"name": "prix_unitaire", "type": "currency", "currency": "XOF", "required": true, "locale": "fr-BJ"},
+    {"name": "remise", "type": "number", "default": 0.1, "format": "percent", "locale": "fr-FR"},
+    {"name": "total", "type": "currency", "currency": "XOF", "locale": "fr-BJ", "expression": "quantite * prix_unitaire"},
+    {"name": "total_net", "type": "currency", "currency": "XOF", "locale": "fr-BJ", "expression": "round(total * (1 - remise))"},
+    {"name": "date_evenement", "type": "date", "required": true, "format": "long", "locale": "fr-FR"},
+    {"name": "heure", "type": "time", "default": "09:30", "locale": "fr-FR"},
+    {"name": "confirme", "type": "boolean", "default": true, "locale": "fr-FR"},
+    {"name": "complement", "type": "text", "required": false}
+  ],
+  "values": {
+    "client": "Aïcha Bello",
+    "quantite": 3,
+    "prix_unitaire": 15000,
+    "date_evenement": "2026-12-24"
+  },
+  "sections": [
+    {
+      "id": "main",
+      "header": {"text": "Confirmation — {{client}}", "align": "right"},
+      "footer": {"text": "Page {page}/{pages}", "align": "center"},
+      "blocks": [
+        {"id": "titre", "type": "heading", "level": 1, "text": "Confirmation pour {{client}}"},
+        {"id": "intro", "type": "paragraph", "runs": [
+          {"text": "Bonjour {{client}}, votre commande de la formule "},
+          {"text": "", "field": {"kind": "variable", "name": "formule"}},
+          {"text": " à "},
+          {"text": "", "field": {"kind": "merge_field", "name": "ville"}},
+          {"text": " est "},
+          {"text": "", "field": {"kind": "if", "condition": {"variable": "confirme", "operator": "eq", "value": true}, "then": "confirmée", "else": "en attente de confirmation"}},
+          {"text": " pour le {{date_evenement}} à {{heure}}."}
+        ]},
+        {"id": "detail", "type": "table",
+         "caption": "Détail de la commande de {{client}}",
+         "caption_numbered": true,
+         "columns": [{"width": "1fr"}, {"width": "42mm", "align": "right"}],
+         "header": ["Article", "Montant"],
+         "rows": [
+           ["{{quantite}} × formule {{formule}} à {{prix_unitaire}}", "{{total}}"],
+           ["Remise de {{remise}}", "− {{total|format=decimal}} × {{remise}}"],
+           [{"text": "Total net à régler", "runs": [{"text": "Total net à régler", "bold": true}]}, {"text": "{{total_net}}", "runs": [{"text": "{{total_net}}", "bold": true}]}]
+         ]},
+        {"id": "points", "type": "list", "items": [
+          "Date courte : {{date_evenement|format=short,locale=fr-FR}} ; date ISO : {{date_evenement|format=iso}}.",
+          "Montant en anglais : {{total_net|locale=en-US}} ; confirmé : {{confirme}}.",
+          "Enregistrement {{record_number}} sur {{record_count}} lors d'une fusion."
+        ]},
+        {"id": "bloc-confirme", "type": "callout", "kind": "note",
+         "condition": {"variable": "confirme", "operator": "truthy"},
+         "text": "Présentez cette confirmation à l'accueil de {{ville}}. {{complement}}"},
+        {"id": "bloc-gros-volume", "type": "paragraph",
+         "condition": {"variable": "quantite", "operator": "gt", "value": 10},
+         "runs": [{"text": "Commande en gros volume : un interlocuteur dédié vous contactera."}]},
+        {"id": "signature", "type": "paragraph", "runs": [
+          {"text": "Document « "},
+          {"text": "", "field": {"kind": "title"}},
+          {"text": " » émis par "},
+          {"text": "", "field": {"kind": "author"}},
+          {"text": " le "},
+          {"text": "", "field": {"kind": "date", "format": "long", "locale": "fr-FR", "value": "2026-12-20T14:30:00"}},
+          {"text": " à "},
+          {"text": "", "field": {"kind": "time", "value": "2026-12-20T14:30:00"}},
+          {"text": " — page "},
+          {"text": "", "field": {"kind": "page"}},
+          {"text": " sur "},
+          {"text": "", "field": {"kind": "pages"}},
+          {"text": "."}
+        ]}
+      ]
+    }
+  ]
+}
