@@ -1,0 +1,19 @@
+[package]
+name = "pagette-bin"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Binaire unique pagette : dispatch CLI / mcp / serve"
+
+[[bin]]
+name = "pagette"
+path = "src/main.rs"
+
+[dependencies]
+pagette-cli.workspace = true
+pagette-mcp.workspace = true
+pagette-api.workspace = true
+
+[dev-dependencies]
+serde_json.workspace = true
