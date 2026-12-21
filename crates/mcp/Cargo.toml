@@ -1,0 +1,14 @@
+[package]
+name = "pagette-mcp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+description = "Adaptateur MCP stdio de pagette (rmcp officiel, outils document_*)"
+
+[dependencies]
+pagette-core.workspace = true
+pagette-service.workspace = true
+serde_json.workspace = true
+rmcp = { version = "=3.16.0", default-features = false, features = ["server", "transport-io"] }
+tokio = { version = "=1.54.2", default-features = false, features = ["rt-multi-thread"] }
