@@ -1,0 +1,213 @@
+{
+  "schema": "pagette/0.1",
+  "id": "corpus-cours",
+  "metadata": {
+    "title": "Cours : mesurer avant de conclure",
+    "author": "Corpus doré pagette",
+    "lang": "fr",
+    "subject": "Document de démonstration du corpus doré pagette (données fictives)"
+  },
+  "page": {
+    "size": "A4",
+    "margins_mm": {
+      "top": 20,
+      "right": 18,
+      "bottom": 20,
+      "left": 18
+    }
+  },
+  "theme": "cours",
+  "sections": [
+    {
+      "id": "corps",
+      "blocks": [
+        {
+          "id": "titre",
+          "type": "heading",
+          "level": 1,
+          "text": "Cours : mesurer avant de conclure"
+        },
+        {
+          "id": "sommaire",
+          "type": "toc",
+          "depth": 2,
+          "title": "Plan du cours"
+        },
+        {
+          "id": "s1",
+          "type": "heading",
+          "level": 2,
+          "text": "1. Pourquoi mesurer"
+        },
+        {
+          "id": "p1",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement."
+            }
+          ],
+          "align": "justify"
+        },
+        {
+          "id": "def",
+          "type": "callout",
+          "kind": "quote",
+          "text": "« Ce qui ne se mesure pas ne se corrige pas : il se commente. » — maxime d'atelier, à discuter en classe."
+        },
+        {
+          "id": "p2",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement."
+            }
+          ],
+          "align": "justify"
+        },
+        {
+          "id": "s2",
+          "type": "heading",
+          "level": 2,
+          "text": "2. Exercice guidé"
+        },
+        {
+          "id": "p3",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre."
+            }
+          ],
+          "align": "justify"
+        },
+        {
+          "id": "exercice",
+          "type": "list",
+          "checklist": true,
+          "items": [
+            {
+              "text": "Choisir un document réel et noter son objectif en une phrase.",
+              "checked": true
+            },
+            {
+              "text": "Lister trois défauts possibles avant de l'ouvrir.",
+              "checked": true
+            },
+            {
+              "text": "Mesurer chaque défaut : où, combien, avec quel effet.",
+              "checked": false
+            },
+            {
+              "text": "Corriger le défaut le plus coûteux, puis re-mesurer.",
+              "checked": false
+            }
+          ]
+        },
+        {
+          "id": "s3",
+          "type": "heading",
+          "level": 2,
+          "text": "3. Grille d'évaluation"
+        },
+        {
+          "id": "tab-grille",
+          "type": "table",
+          "style": "grid",
+          "caption": "Grille fictive d'évaluation de l'exercice.",
+          "caption_numbered": true,
+          "columns": [
+            {
+              "width": "58mm"
+            },
+            {
+              "width": "1fr"
+            },
+            {
+              "width": "26mm",
+              "align": "right"
+            }
+          ],
+          "header": [
+            "Critère",
+            "Attendu",
+            "Points"
+          ],
+          "rows": [
+            [
+              "Objectif",
+              "Une phrase vérifiable",
+              "4"
+            ],
+            [
+              "Mesures",
+              "Chiffrées et localisées",
+              "8"
+            ],
+            [
+              "Correction",
+              "Re-mesurée après coup",
+              "8"
+            ]
+          ]
+        },
+        {
+          "id": "p4",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement."
+            }
+          ],
+          "align": "justify"
+        },
+        {
+          "id": "cols",
+          "type": "columns",
+          "count": 2,
+          "blocks": [
+            {
+              "id": "col-a",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Colonne de gauche : les erreurs fréquentes sont les chiffres sans unité, les moyennes sans effectif et les conclusions sans seuil de décision."
+                }
+              ]
+            },
+            {
+              "id": "cols-saut",
+              "type": "column_break"
+            },
+            {
+              "id": "col-b",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "Colonne de droite : les bons réflexes sont la provenance datée, l'intervalle plutôt que le point unique, et la relecture par une seconde personne."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre."
+            }
+          ],
+          "align": "justify"
+        }
+      ],
+      "header": {
+        "text": "Cours — mesurer avant de conclure"
+      },
+      "footer": {
+        "text": "{page}/{pages}",
+        "align": "center"
+      }
+    }
+  ]
+}
