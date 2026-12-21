@@ -1,0 +1,242 @@
+{
+  "id": "typographie",
+  "metadata": {
+    "author": "pagette",
+    "lang": "fr",
+    "title": "Typographie fine pagette"
+  },
+  "schema": "pagette/0.1",
+  "sections": [
+    {
+      "blocks": [
+        {
+          "id": "titre",
+          "level": 1,
+          "text": "Typographie fine",
+          "type": "heading"
+        },
+        {
+          "align": "justify",
+          "first_line_indent_mm": 8,
+          "id": "justifie",
+          "line_spacing": 1.5,
+          "runs": [
+            {
+              "text": "Ce paragraphe est justifié, en interligne un et demi, avec un retrait de première ligne de huit millimètres. "
+            },
+            {
+              "text": "Le texte souligné",
+              "underline": true
+            },
+            {
+              "text": ", "
+            },
+            {
+              "strikethrough": true,
+              "text": "le texte barré"
+            },
+            {
+              "text": " et les "
+            },
+            {
+              "small_caps": true,
+              "text": "petites capitales"
+            },
+            {
+              "text": " cohabitent dans le même paragraphe, chacun porté par son run."
+            }
+          ],
+          "space_after_pt": 10,
+          "type": "paragraph"
+        },
+        {
+          "align": "left",
+          "id": "gauche",
+          "indent_left_mm": 12,
+          "indent_right_mm": 12,
+          "runs": [
+            {
+              "text": "Paragraphe aligné à gauche, retiré de douze millimètres des deux côtés, avec des espaces avant et après réglés en points. La couleur "
+            },
+            {
+              "bold": true,
+              "color": "#1a4d99",
+              "text": "bleue foncée"
+            },
+            {
+              "text": " et le "
+            },
+            {
+              "highlight": "#fff3b0",
+              "text": "surlignage jaune pâle"
+            },
+            {
+              "text": " restent lisibles : le contraste est audité."
+            }
+          ],
+          "space_after_pt": 6,
+          "space_before_pt": 6,
+          "type": "paragraph"
+        },
+        {
+          "align": "center",
+          "id": "centre",
+          "runs": [
+            {
+              "size_pt": 13,
+              "text": "Ligne centrée en "
+            },
+            {
+              "font": "DejaVu Sans Mono",
+              "size_pt": 13,
+              "text": "DejaVu Sans Mono"
+            },
+            {
+              "size_pt": 13,
+              "text": ", corps 13 points."
+            }
+          ],
+          "space_after_pt": 8,
+          "space_before_pt": 8,
+          "type": "paragraph"
+        },
+        {
+          "align": "right",
+          "id": "droite",
+          "runs": [
+            {
+              "text": "Aligné à droite, en "
+            },
+            {
+              "font": "New Computer Modern",
+              "italic": true,
+              "text": "New Computer Modern"
+            },
+            {
+              "text": "."
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "align": "left",
+          "hanging_indent_mm": 10,
+          "id": "suspendu",
+          "indent_left_mm": 6,
+          "line_spacing": 1.15,
+          "runs": [
+            {
+              "text": "Retrait suspendu : la première ligne part en saillie à gauche et les lignes suivantes sont retirées, comme dans une bibliographie. Ce paragraphe assez long se replie sur plusieurs lignes pour le montrer."
+            }
+          ],
+          "space_before_pt": 10,
+          "type": "paragraph"
+        },
+        {
+          "id": "s2",
+          "level": 2,
+          "text": "Tabulations",
+          "type": "heading"
+        },
+        {
+          "align": "left",
+          "id": "tab-sommaire",
+          "runs": [
+            {
+              "text": "Chapitre premier\t12"
+            }
+          ],
+          "tab_stops": [
+            {
+              "align": "right",
+              "leader": "dot",
+              "position_mm": 150
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "align": "left",
+          "id": "tab-centre",
+          "runs": [
+            {
+              "text": "Nom\tCentré sur le taquet\tValeur"
+            }
+          ],
+          "tab_stops": [
+            {
+              "align": "center",
+              "position_mm": 60
+            },
+            {
+              "align": "left",
+              "position_mm": 130
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "align": "left",
+          "id": "tab-decimal-1",
+          "runs": [
+            {
+              "text": "Planner Business\t1 240,50"
+            }
+          ],
+          "tab_stops": [
+            {
+              "align": "decimal",
+              "position_mm": 90
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "align": "left",
+          "id": "tab-decimal-2",
+          "runs": [
+            {
+              "text": "Kit Client Pro\t860,00"
+            }
+          ],
+          "tab_stops": [
+            {
+              "align": "decimal",
+              "position_mm": 90
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "align": "left",
+          "id": "tab-defaut",
+          "runs": [
+            {
+              "text": "Sans taquet\tle saut vaut 12,7 mm"
+            }
+          ],
+          "type": "paragraph"
+        },
+        {
+          "align": "justify",
+          "id": "conclusion",
+          "runs": [
+            {
+              "text": "Chaque réglage de cette page existe dans le modèle, le schéma, le rendu PDF et l'export DOCX natif. L'audit géométrique re-mesure les lignes après justification, retraits et tabulations : ce document doit rester au score 100, sans diagnostic."
+            }
+          ],
+          "space_before_pt": 12,
+          "type": "paragraph"
+        }
+      ],
+      "footer": {
+        "text": "{page}/{pages}"
+      },
+      "header": {
+        "text": "Typographie fine"
+      },
+      "id": "corps"
+    }
+  ],
+  "theme": "rapport"
+}
