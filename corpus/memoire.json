@@ -1,0 +1,264 @@
+{
+  "schema": "pagette/0.1",
+  "id": "corpus-memoire",
+  "metadata": {
+    "title": "Mémoire : la mesure dans les documents d'agent",
+    "author": "Corpus doré pagette",
+    "lang": "fr",
+    "subject": "Document de démonstration du corpus doré pagette (données fictives)"
+  },
+  "page": {
+    "size": "A4",
+    "margins_mm": {
+      "top": 20,
+      "right": 18,
+      "bottom": 20,
+      "left": 18
+    }
+  },
+  "theme": "cours",
+  "sections": [
+    {
+      "id": "corps",
+      "blocks": [
+        {
+          "id": "titre",
+          "type": "heading",
+          "level": 1,
+          "text": "Mémoire : la mesure dans les documents d'agent"
+        },
+        {
+          "id": "sommaire",
+          "type": "toc",
+          "depth": 2,
+          "title": "Sommaire"
+        },
+        {
+          "id": "table-figures",
+          "type": "caption_list",
+          "kind": "figures",
+          "title": "Table des figures"
+        },
+        {
+          "id": "table-tableaux",
+          "type": "caption_list",
+          "kind": "tables",
+          "title": "Table des tableaux"
+        },
+        {
+          "id": "s1",
+          "type": "heading",
+          "level": 2,
+          "text": "1. Problématique"
+        },
+        {
+          "id": "p1",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Un agent qui produit un document ne voit pas la page qu'il écrit. Sans mesure géométrique, un tableau trop large ou un titre orphelin ne sont découverts qu'à la lecture humaine"
+            },
+            {
+              "text": "",
+              "footnote": {
+                "text": "C'est le problème fondateur de pagette : rendre la page mesurable par l'agent qui l'écrit."
+              }
+            },
+            {
+              "text": ". La littérature sur la composition automatique insiste sur la séparation entre modèle sémantique et rendu"
+            },
+            {
+              "text": "",
+              "endnote": {
+                "text": "Séparation modèle/rendu : le document JSON est la source, PDF et DOCX sont des projections."
+              }
+            },
+            {
+              "text": ", séparation que ce mémoire met à l'épreuve sur un corpus réel. "
+            },
+            {
+              "text": "Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre."
+            }
+          ],
+          "align": "justify"
+        },
+        {
+          "id": "fig-memoire",
+          "type": "image",
+          "src": "assets/banniere.png",
+          "alt": "Bannière bleue de démonstration du mémoire",
+          "caption": "Bannière du corpus, légende numérotée.",
+          "caption_numbered": true,
+          "width_mm": 120
+        },
+        {
+          "id": "p2",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "La "
+            },
+            {
+              "text": "",
+              "cross_ref": {
+                "kind": "label",
+                "target": "fig-memoire"
+              }
+            },
+            {
+              "text": " illustre le principe : la légende est numérotée par le moteur, le renvoi est résolu au rendu, et la table des figures liste la page mesurée. "
+            },
+            {
+              "text": "Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre."
+            }
+          ],
+          "align": "justify"
+        },
+        {
+          "id": "saut-1",
+          "type": "page_break"
+        },
+        {
+          "id": "s2",
+          "type": "heading",
+          "level": 2,
+          "text": "2. Méthode"
+        },
+        {
+          "id": "p3",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre."
+            }
+          ],
+          "align": "justify"
+        },
+        {
+          "id": "tab-methode",
+          "type": "table",
+          "style": "minimal",
+          "caption": "Étapes de la boucle mesurée.",
+          "caption_numbered": true,
+          "columns": [
+            {
+              "width": "42mm"
+            },
+            {
+              "width": "1fr"
+            }
+          ],
+          "header": [
+            "Étape",
+            "Preuve produite"
+          ],
+          "rows": [
+            [
+              "Créer",
+              "Document JSON versionné"
+            ],
+            [
+              "Auditer",
+              "Diagnostics localisés et mesurés"
+            ],
+            [
+              "Corriger",
+              "Patch transactionnel, re-audit"
+            ],
+            [
+              "Exporter",
+              "PDF et DOCX, bloqués si erreur"
+            ]
+          ]
+        },
+        {
+          "id": "p4",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Le "
+            },
+            {
+              "text": "",
+              "cross_ref": {
+                "kind": "label_page",
+                "target": "tab-methode"
+              }
+            },
+            {
+              "text": " résume la boucle. "
+            },
+            {
+              "text": "Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre."
+            },
+            {
+              "text": "",
+              "footnote": {
+                "runs": [
+                  {
+                    "text": "Note formatée : "
+                  },
+                  {
+                    "text": "gras",
+                    "bold": true
+                  },
+                  {
+                    "text": " et "
+                  },
+                  {
+                    "text": "italique",
+                    "italic": true
+                  },
+                  {
+                    "text": " dans la note."
+                  }
+                ]
+              }
+            }
+          ],
+          "align": "justify"
+        },
+        {
+          "id": "s3",
+          "type": "heading",
+          "level": 2,
+          "text": "3. Bibliographie"
+        },
+        {
+          "id": "bib1",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Exemple, A. (2026). Mesurer la page avant de la diffuser. Revue fictive de démonstration, 1(1), 1–12."
+            }
+          ],
+          "hanging_indent_mm": 10,
+          "indent_left_mm": 10
+        },
+        {
+          "id": "bib2",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Modèle, B. (2026). Documents sémantiques et diagnostics géométriques. Actes fictifs du corpus doré, 34–41."
+            }
+          ],
+          "hanging_indent_mm": 10,
+          "indent_left_mm": 10
+        },
+        {
+          "id": "notes-fin",
+          "type": "endnotes",
+          "title": "Notes de fin"
+        }
+      ],
+      "header": {
+        "text": "Mémoire — démonstration"
+      },
+      "footer": {
+        "text": "{page}/{pages}",
+        "align": "center"
+      }
+    }
+  ]
+}
