@@ -1,0 +1,188 @@
+{
+    "id": "rapport-ventes-2026",
+    "metadata": {
+        "author": "MichleDev",
+        "lang": "fr",
+        "title": "Rapport des ventes 2026"
+    },
+    "page": {
+        "margins_mm": {
+            "bottom": 20,
+            "left": 18,
+            "right": 18,
+            "top": 20
+        },
+        "size": "A4"
+    },
+    "schema": "docengine/0.1",
+    "sections": [
+        {
+            "blocks": [
+                {
+                    "id": "titre",
+                    "level": 1,
+                    "text": "Rapport des ventes 2026",
+                    "type": "heading"
+                },
+                {
+                    "id": "sommaire",
+                    "type": "toc"
+                },
+                {
+                    "id": "intro-titre",
+                    "level": 2,
+                    "text": "Introduction",
+                    "type": "heading"
+                },
+                {
+                    "id": "intro",
+                    "runs": [
+                        {
+                            "text": "Ce rapport pr\u00e9sente les ventes de produits digitaux de MichleDev pour l'ann\u00e9e 2026. Les ventes ont progress\u00e9 de "
+                        },
+                        {
+                            "bold": true,
+                            "text": "18 %"
+                        },
+                        {
+                            "text": " par rapport \u00e0 l'ann\u00e9e pr\u00e9c\u00e9dente, port\u00e9es par le catalogue en ligne et par l'audience construite sur les pages de contenu. "
+                        },
+                        {
+                            "italic": true,
+                            "text": "Les chiffres ci-dessous sont provisoires au 15 d\u00e9cembre."
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "id": "points",
+                    "items": [
+                        "Deux produits digitaux en vente sur le catalogue",
+                        "Paiement mobile et livraison par e-mail s\u00e9curis\u00e9",
+                        "Audience francophone d\u00e9j\u00e0 en ligne, construite avant les produits"
+                    ],
+                    "type": "list"
+                },
+                {
+                    "id": "alerte",
+                    "kind": "warning",
+                    "text": "Attention : le tableau de la page suivante est volontairement trop large. Il sert \u00e0 d\u00e9montrer le diagnostic TABLE_OVERFLOW_X, sa mesure sur le rendu et sa correction automatique.",
+                    "type": "callout"
+                },
+                {
+                    "id": "saut-1",
+                    "type": "page_break"
+                },
+                {
+                    "id": "resultats-titre",
+                    "level": 2,
+                    "text": "R\u00e9sultats par produit",
+                    "type": "heading"
+                },
+                {
+                    "id": "resultats-intro",
+                    "runs": [
+                        {
+                            "text": "Le tableau suivant d\u00e9taille, produit par produit, le nombre de ventes, le prix unitaire et le montant total encaiss\u00e9 sur l'ann\u00e9e."
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "columns": [
+                        {
+                            "width": "80mm"
+                        },
+                        {
+                            "align": "right",
+                            "width": "55mm"
+                        },
+                        {
+                            "align": "right",
+                            "width": "65mm"
+                        }
+                    ],
+                    "header": [
+                        "Produit",
+                        "Ventes",
+                        "Montant (FCFA)"
+                    ],
+                    "id": "ventes",
+                    "rows": [
+                        [
+                            "Planner Business 2027",
+                            "412",
+                            "1 236 000"
+                        ],
+                        [
+                            "Kit Candidature Digitale 2027",
+                            "344",
+                            "860 000"
+                        ],
+                        [
+                            "Guides et mod\u00e8les bonus",
+                            "128",
+                            "256 000"
+                        ],
+                        [
+                            "Total 2026",
+                            "884",
+                            "2 352 000"
+                        ]
+                    ],
+                    "type": "table"
+                },
+                {
+                    "id": "resultats-note",
+                    "runs": [
+                        {
+                            "text": "Le panier moyen reste stable. La croissance vient du volume, pas d'une hausse des prix, ce qui confirme la strat\u00e9gie audience d'abord, produits ensuite."
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "id": "saut-2",
+                    "type": "page_break"
+                },
+                {
+                    "id": "conclusion-titre",
+                    "level": 2,
+                    "text": "Conclusion",
+                    "type": "heading"
+                },
+                {
+                    "id": "conclusion",
+                    "runs": [
+                        {
+                            "text": "L'ann\u00e9e 2026 valide le mod\u00e8le : un catalogue court, des produits utiles et \u00e9ditables, une livraison automatique fiable. "
+                        },
+                        {
+                            "bold": true,
+                            "text": "Objectif 2027 : doubler l'audience et porter le catalogue \u00e0 cinq produits."
+                        }
+                    ],
+                    "type": "paragraph"
+                },
+                {
+                    "id": "actions",
+                    "items": [
+                        "Publier deux contenus par jour et par page",
+                        "Lancer un nouveau produit digital par trimestre",
+                        "Mesurer les ventes chaque dimanche et ajuster"
+                    ],
+                    "ordered": true,
+                    "type": "list"
+                }
+            ],
+            "footer": {
+                "text": "{page}/{pages}"
+            },
+            "header": {
+                "text": "Rapport des ventes 2026 \u2014 MichleDev"
+            },
+            "id": "corps"
+        }
+    ],
+    "theme": "rapport"
+}
