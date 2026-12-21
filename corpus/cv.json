@@ -1,0 +1,165 @@
+{
+  "schema": "pagette/0.1",
+  "id": "corpus-cv",
+  "metadata": {
+    "title": "CV — Aïcha Exemple (démonstration)",
+    "author": "Corpus doré pagette",
+    "lang": "fr",
+    "subject": "Document de démonstration du corpus doré pagette (données fictives)"
+  },
+  "page": {
+    "size": "A4",
+    "margins_mm": {
+      "top": 20,
+      "right": 18,
+      "bottom": 20,
+      "left": 18
+    }
+  },
+  "theme": "lettre",
+  "sections": [
+    {
+      "id": "corps",
+      "blocks": [
+        {
+          "id": "nom",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Aïcha Exemple",
+              "bold": true,
+              "size_pt": 20
+            }
+          ],
+          "align": "center"
+        },
+        {
+          "id": "fonction",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Développeuse fullstack — Cotonou (profil fictif de démonstration)"
+            }
+          ],
+          "align": "center"
+        },
+        {
+          "id": "s-exp",
+          "type": "heading",
+          "level": 2,
+          "text": "Expérience"
+        },
+        {
+          "id": "exp1",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "2024–2026\tDéveloppeuse web, Atelier Exemple"
+            }
+          ],
+          "tab_stops": [
+            {
+              "position_mm": 32,
+              "align": "left"
+            }
+          ]
+        },
+        {
+          "id": "exp1-detail",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Sites vitrines et catalogues, paiement mobile, livraison par e-mail. Chaque livraison est auditée avant envoi : aucun document défectueux ne part chez le client."
+            }
+          ]
+        },
+        {
+          "id": "exp2",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "2022–2024\tIntégratrice, Studio Démo"
+            }
+          ],
+          "tab_stops": [
+            {
+              "position_mm": 32,
+              "align": "left"
+            }
+          ]
+        },
+        {
+          "id": "exp2-detail",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Intégration responsive, accessibilité de base, performance mesurée sur téléphone d'entrée de gamme."
+            }
+          ]
+        },
+        {
+          "id": "s-comp",
+          "type": "heading",
+          "level": 2,
+          "text": "Compétences"
+        },
+        {
+          "id": "tab-comp",
+          "type": "table",
+          "style": "minimal",
+          "header_row": false,
+          "columns": [
+            {
+              "width": "48mm"
+            },
+            {
+              "width": "1fr"
+            }
+          ],
+          "header": [
+            "Domaine",
+            "Détail"
+          ],
+          "rows": [
+            [
+              "Langages",
+              "TypeScript, JavaScript, SQL, HTML et CSS"
+            ],
+            [
+              "Outils",
+              "Git, déploiement continu, tests automatisés"
+            ],
+            [
+              "Documents",
+              "PDF et DOCX générés, audités, publipostage"
+            ]
+          ]
+        },
+        {
+          "id": "s-form",
+          "type": "heading",
+          "level": 2,
+          "text": "Formation"
+        },
+        {
+          "id": "liste-form",
+          "type": "list",
+          "items": [
+            "Licence informatique (établissement fictif), 2022.",
+            "Formation continue : accessibilité web, 2025."
+          ]
+        },
+        {
+          "id": "accroche",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre."
+            }
+          ],
+          "align": "justify"
+        }
+      ]
+    }
+  ]
+}
