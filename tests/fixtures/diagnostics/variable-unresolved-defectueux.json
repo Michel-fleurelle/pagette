@@ -1,0 +1,48 @@
+{
+  "schema": "pagette/0.1",
+  "id": "fixture-variable",
+  "version": 1,
+  "metadata": {
+    "title": "fixture-variable",
+    "lang": "fr"
+  },
+  "theme": "rapport",
+  "variables": [
+    {
+      "name": "client",
+      "type": "text",
+      "required": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "main",
+      "blocks": [
+        {
+          "id": "titre",
+          "type": "heading",
+          "level": 1,
+          "text": "Confirmation"
+        },
+        {
+          "id": "p1",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Bonjour {{client}}, votre commande est confirmée et sera préparée avec soin par nos équipes avant la date convenue ensemble."
+            }
+          ]
+        },
+        {
+          "id": "suite",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
