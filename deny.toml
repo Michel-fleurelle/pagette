@@ -1,0 +1,31 @@
+# Configuration cargo-deny préparée en M5 (outil non installé localement,
+# aucune installation système ; contrôle équivalent hors ligne :
+# scripts/audit-licences.py). À activer en CI dès que cargo-deny y est
+# disponible : `cargo deny check licenses bans sources`.
+# La liste reflète exactement les licences du lockfile auditées en M4/M5.
+
+[licenses]
+allow = [
+    "MIT",
+    "Apache-2.0",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "Zlib",
+    "Unicode-3.0",
+    "Unlicense",
+    "0BSD",
+    "CC0-1.0",
+    "BSL-1.0",
+]
+# Une alternative LGPL-2.1-or-later existe dans une expression OR du
+# lockfile ; elle n'est jamais retenue (voir audit-licences.py).
+exceptions = []
+
+[bans]
+multiple-versions = "warn"
+wildcards = "deny"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]
