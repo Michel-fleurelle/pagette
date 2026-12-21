@@ -1,0 +1,96 @@
+{
+  "schema": "pagette/0.1",
+  "id": "corpus-affiche",
+  "metadata": {
+    "title": "Affiche — Mesurer avant de conclure",
+    "author": "Corpus doré pagette",
+    "lang": "fr",
+    "subject": "Document de démonstration du corpus doré pagette (données fictives)"
+  },
+  "page": {
+    "size": "A5",
+    "margins_mm": {
+      "top": 14,
+      "right": 14,
+      "bottom": 14,
+      "left": 14
+    }
+  },
+  "theme": {
+    "name": "rapport",
+    "accent": "#1a4d99"
+  },
+  "sections": [
+    {
+      "id": "corps",
+      "blocks": [
+        {
+          "id": "surtitre",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "ATELIER OUVERT",
+              "bold": true,
+              "size_pt": 14,
+              "color": "#1a4d99"
+            }
+          ],
+          "align": "center",
+          "space_before_pt": 24
+        },
+        {
+          "id": "titre-affiche",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Mesurer\navant de\nconclure",
+              "bold": true,
+              "size_pt": 34
+            }
+          ],
+          "align": "center",
+          "space_before_pt": 12,
+          "space_after_pt": 12
+        },
+        {
+          "id": "img",
+          "type": "image",
+          "src": "assets/banniere.png",
+          "alt": "Bannière bleue de l'affiche",
+          "width_mm": 95
+        },
+        {
+          "id": "details",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Samedi 9 janvier 2027 — 9 h à 12 h\nSalle de démonstration, Cotonou\nEntrée libre, inscription sur place",
+              "size_pt": 14
+            }
+          ],
+          "align": "center",
+          "space_before_pt": 14
+        },
+        {
+          "id": "note",
+          "type": "callout",
+          "kind": "note",
+          "text": "Apportez un document réel : nous le mesurerons ensemble, défauts chiffrés à l'appui."
+        },
+        {
+          "id": "pied",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Affiche de démonstration du corpus doré pagette — événement fictif.",
+              "italic": true,
+              "size_pt": 10
+            }
+          ],
+          "align": "center",
+          "space_before_pt": 16
+        }
+      ]
+    }
+  ]
+}
