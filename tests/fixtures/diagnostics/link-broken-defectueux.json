@@ -1,0 +1,57 @@
+{
+  "schema": "pagette/0.1",
+  "id": "fixture-link",
+  "version": 1,
+  "metadata": {
+    "title": "fixture-link",
+    "lang": "fr"
+  },
+  "page": {
+    "size": "A4",
+    "margins_mm": {
+      "top": 18,
+      "right": 18,
+      "bottom": 18,
+      "left": 18
+    }
+  },
+  "theme": "rapport",
+  "sections": [
+    {
+      "id": "main",
+      "blocks": [
+        {
+          "id": "s1",
+          "type": "heading",
+          "level": 1,
+          "text": "Résultats"
+        },
+        {
+          "id": "p1",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Voir "
+            },
+            {
+              "text": "la section",
+              "link": "#section-inexistante"
+            },
+            {
+              "text": " pour le détail."
+            }
+          ]
+        },
+        {
+          "id": "suite",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
