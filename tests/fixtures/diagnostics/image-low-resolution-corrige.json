@@ -1,0 +1,57 @@
+{
+  "schema": "pagette/0.1",
+  "id": "fixture-image",
+  "version": 1,
+  "metadata": {
+    "title": "fixture-image",
+    "lang": "fr"
+  },
+  "page": {
+    "size": "A4",
+    "margins_mm": {
+      "top": 18,
+      "right": 18,
+      "bottom": 18,
+      "left": 18
+    }
+  },
+  "theme": "rapport",
+  "sections": [
+    {
+      "id": "main",
+      "blocks": [
+        {
+          "id": "titre",
+          "type": "heading",
+          "level": 1,
+          "text": "Illustration"
+        },
+        {
+          "id": "intro",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. "
+            }
+          ]
+        },
+        {
+          "id": "img",
+          "type": "image",
+          "src": "assets/petite.png",
+          "alt": "Bannière de démonstration",
+          "width_mm": 20
+        },
+        {
+          "id": "suite",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
