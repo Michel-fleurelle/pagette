@@ -1,0 +1,11 @@
+[
+  {"id": "aicha-bello", "client": "Aïcha Bello", "ville": "Cotonou", "formule": "Pro",
+   "quantite": 3, "prix_unitaire": 15000, "date_evenement": "2026-12-24",
+   "complement": "Accès par la cour intérieure."},
+  {"id": "marc-dossou", "client": "Marc Dossou", "ville": "Porto-Novo", "formule": "Premium",
+   "quantite": 12, "prix_unitaire": 20000, "remise": 0.15,
+   "date_evenement": "2027-01-15", "heure": "10:00"},
+  {"id": "sara-n-diaye", "client": "Sara N'Diaye", "ville": "Abomey-Calavi",
+   "formule": "Essentiel", "quantite": 1, "prix_unitaire": 9000, "remise": 0,
+   "date_evenement": "2027-02-02", "confirme": false}
+]
