@@ -1,0 +1,60 @@
+{
+  "schema": "pagette/0.1",
+  "id": "fixture-widow-orphan",
+  "version": 1,
+  "metadata": {
+    "title": "fixture-widow-orphan",
+    "lang": "fr"
+  },
+  "page": {
+    "size": "A4",
+    "margins_mm": {
+      "top": 18,
+      "right": 18,
+      "bottom": 18,
+      "left": 18
+    }
+  },
+  "theme": "rapport",
+  "sections": [
+    {
+      "id": "main",
+      "blocks": [
+        {
+          "id": "titre",
+          "type": "heading",
+          "level": 1,
+          "text": "Analyse"
+        },
+        {
+          "id": "remplissage",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. "
+            }
+          ]
+        },
+        {
+          "id": "cible",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. "
+            }
+          ],
+          "widow_orphan_control": false
+        },
+        {
+          "id": "suite",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
