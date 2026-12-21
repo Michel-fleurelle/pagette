@@ -1,0 +1,100 @@
+{
+  "schema": "pagette/0.1",
+  "id": "fixture-table-overflow",
+  "version": 1,
+  "metadata": {
+    "title": "fixture-table-overflow",
+    "lang": "fr"
+  },
+  "page": {
+    "size": "A4",
+    "margins_mm": {
+      "top": 18,
+      "right": 18,
+      "bottom": 18,
+      "left": 18
+    }
+  },
+  "theme": "rapport",
+  "sections": [
+    {
+      "id": "main",
+      "blocks": [
+        {
+          "id": "titre",
+          "type": "heading",
+          "level": 1,
+          "text": "Ventes par région"
+        },
+        {
+          "id": "intro",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. "
+            }
+          ]
+        },
+        {
+          "id": "ventes",
+          "type": "table",
+          "columns": [
+            {
+              "width": "69.6mm"
+            },
+            {
+              "width": "47.9mm"
+            },
+            {
+              "width": "56.5mm"
+            }
+          ],
+          "header": [
+            {
+              "text": "Région"
+            },
+            {
+              "text": "Ventes"
+            },
+            {
+              "text": "Écart"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "Nord"
+              },
+              {
+                "text": "1 240"
+              },
+              {
+                "text": "+4 %"
+              }
+            ],
+            [
+              {
+                "text": "Sud"
+              },
+              {
+                "text": "980"
+              },
+              {
+                "text": "-2 %"
+              }
+            ]
+          ]
+        },
+        {
+          "id": "conclusion",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. Le rapport trimestriel présente les résultats détaillés de chaque région, avec les écarts constatés et les actions correctives engagées par les équipes. "
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
