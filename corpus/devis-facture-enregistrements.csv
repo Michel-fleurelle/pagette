@@ -1,0 +1,4 @@
+id;client;numero;prestation;quantite;prix_unitaire;remise;echeance;paye
+dev-2026-001;Cliente Exemple;DEV-2026-001;Conception d'un site vitrine;1;250 000 FCFA;0,1;15/01/2027;non
+dev-2026-002;Atelier Partenaire;DEV-2026-002;Jours de formation (par jour);3;60 000;0;01/02/2027;oui
+dev-2026-003;Association Démo;DEV-2026-003;Maintenance mensuelle;6;25 000;0,05;01/03/2027;non
