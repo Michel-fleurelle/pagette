@@ -1,0 +1,244 @@
+{
+  "schema": "pagette/0.1",
+  "id": "corpus-devis-facture",
+  "metadata": {
+    "title": "Devis {{numero}} — {{client}}",
+    "author": "Corpus doré pagette",
+    "lang": "fr",
+    "subject": "Document de démonstration du corpus doré pagette (données fictives)"
+  },
+  "page": {
+    "size": "A4",
+    "margins_mm": {
+      "top": 20,
+      "right": 18,
+      "bottom": 20,
+      "left": 18
+    }
+  },
+  "theme": "rapport",
+  "sections": [
+    {
+      "id": "corps",
+      "blocks": [
+        {
+          "id": "titre",
+          "type": "heading",
+          "level": 1,
+          "text": "Devis {{numero}}"
+        },
+        {
+          "id": "client",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Client : {{client}}"
+            }
+          ]
+        },
+        {
+          "id": "tab-devis",
+          "type": "table",
+          "style": "banded",
+          "caption": "Détail de la prestation.",
+          "caption_numbered": true,
+          "columns": [
+            {
+              "width": "1fr"
+            },
+            {
+              "width": "28mm",
+              "align": "right"
+            },
+            {
+              "width": "38mm",
+              "align": "right"
+            },
+            {
+              "width": "38mm",
+              "align": "right"
+            }
+          ],
+          "header": [
+            "Prestation",
+            "Quantité",
+            "Prix unitaire",
+            "Total"
+          ],
+          "rows": [
+            [
+              "{{prestation}}",
+              "{{quantite}}",
+              "{{prix_unitaire}}",
+              "{{total}}"
+            ]
+          ]
+        },
+        {
+          "id": "remise",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Remise appliquée : "
+            },
+            {
+              "text": "",
+              "field": {
+                "kind": "variable",
+                "name": "remise"
+              }
+            },
+            {
+              "text": ". Total net à payer : "
+            },
+            {
+              "text": "",
+              "field": {
+                "kind": "variable",
+                "name": "total_net"
+              }
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "id": "echeance",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Échéance de paiement : "
+            },
+            {
+              "text": "",
+              "field": {
+                "kind": "variable",
+                "name": "echeance"
+              }
+            },
+            {
+              "text": ". Statut : "
+            },
+            {
+              "text": "",
+              "field": {
+                "kind": "if",
+                "condition": {
+                  "variable": "paye",
+                  "operator": "eq",
+                  "value": true
+                },
+                "then": "payé",
+                "else": "en attente de paiement"
+              }
+            },
+            {
+              "text": "."
+            }
+          ]
+        },
+        {
+          "id": "conditions",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre."
+            }
+          ],
+          "align": "justify"
+        },
+        {
+          "id": "note",
+          "type": "callout",
+          "kind": "note",
+          "text": "Document de démonstration du corpus doré : les montants proviennent des variables typées, jamais d'un texte recopié à la main."
+        }
+      ],
+      "header": {
+        "text": "Devis {{numero}}"
+      },
+      "footer": {
+        "text": "{page}/{pages}",
+        "align": "center"
+      }
+    }
+  ],
+  "variables": [
+    {
+      "name": "client",
+      "type": "text",
+      "required": true,
+      "description": "Nom du client"
+    },
+    {
+      "name": "numero",
+      "type": "text",
+      "required": true,
+      "description": "Numéro du document"
+    },
+    {
+      "name": "prestation",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "quantite",
+      "type": "integer",
+      "required": true,
+      "min": 1,
+      "max": 1000
+    },
+    {
+      "name": "prix_unitaire",
+      "type": "currency",
+      "currency": "XOF",
+      "required": true,
+      "locale": "fr-BJ"
+    },
+    {
+      "name": "remise",
+      "type": "number",
+      "default": 0,
+      "format": "percent",
+      "locale": "fr-FR"
+    },
+    {
+      "name": "total",
+      "type": "currency",
+      "currency": "XOF",
+      "locale": "fr-BJ",
+      "expression": "quantite * prix_unitaire"
+    },
+    {
+      "name": "total_net",
+      "type": "currency",
+      "currency": "XOF",
+      "locale": "fr-BJ",
+      "expression": "round(total * (1 - remise))"
+    },
+    {
+      "name": "echeance",
+      "type": "date",
+      "required": true,
+      "format": "long",
+      "locale": "fr-FR"
+    },
+    {
+      "name": "paye",
+      "type": "boolean",
+      "default": false,
+      "locale": "fr-FR"
+    }
+  ],
+  "values": {
+    "client": "Cliente Exemple",
+    "numero": "DEV-2026-001",
+    "prestation": "Conception d'un site vitrine",
+    "quantite": 1,
+    "prix_unitaire": 250000,
+    "remise": 0.1,
+    "echeance": "2027-01-15",
+    "paye": false
+  }
+}
