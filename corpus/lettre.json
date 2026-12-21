@@ -1,0 +1,137 @@
+{
+  "schema": "pagette/0.1",
+  "id": "corpus-lettre",
+  "metadata": {
+    "title": "Lettre de proposition (démonstration)",
+    "author": "Corpus doré pagette",
+    "lang": "fr",
+    "subject": "Document de démonstration du corpus doré pagette (données fictives)"
+  },
+  "page": {
+    "size": "A4",
+    "margins_mm": {
+      "top": 20,
+      "right": 18,
+      "bottom": 20,
+      "left": 18
+    }
+  },
+  "theme": "lettre",
+  "sections": [
+    {
+      "id": "corps",
+      "blocks": [
+        {
+          "id": "expediteur",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Atelier Exemple\n12, rue de la Démonstration\nCotonou"
+            }
+          ],
+          "align": "left"
+        },
+        {
+          "id": "date",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Cotonou, le 20 décembre 2026"
+            }
+          ],
+          "align": "right"
+        },
+        {
+          "id": "destinataire",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Madame la Directrice\nService des partenariats\nPorto-Novo"
+            }
+          ],
+          "align": "left"
+        },
+        {
+          "id": "objet",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Objet : ",
+              "bold": true
+            },
+            {
+              "text": "proposition de collaboration pour le premier trimestre 2027"
+            }
+          ]
+        },
+        {
+          "id": "appel",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Madame la Directrice,"
+            }
+          ]
+        },
+        {
+          "id": "p1",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre."
+            }
+          ],
+          "align": "justify"
+        },
+        {
+          "id": "p2",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre."
+            }
+          ],
+          "align": "justify"
+        },
+        {
+          "id": "points",
+          "type": "list",
+          "items": [
+            "Un calendrier partagé, revu chaque lundi.",
+            "Un point d'avancement écrit de dix lignes, sans réunion supplémentaire.",
+            "Une décision explicite à chaque étape : poursuivre, ajuster ou arrêter."
+          ]
+        },
+        {
+          "id": "p3",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre. Ce paragraphe décrit une méthode de travail reproductible : chaque affirmation est reliée à une mesure, chaque mesure à un document source, et chaque document source à un responsable nommé. Quand un écart apparaît, il est consigné avec sa cause probable plutôt que corrigé en silence, afin que la relecture puisse suivre le raisonnement. Cette discipline coûte quelques minutes par semaine et évite les reprises coûteuses en fin de trimestre."
+            }
+          ],
+          "align": "justify"
+        },
+        {
+          "id": "formule",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "Je vous prie d'agréer, Madame la Directrice, l'expression de mes salutations distinguées."
+            }
+          ]
+        },
+        {
+          "id": "signature",
+          "type": "paragraph",
+          "runs": [
+            {
+              "text": "A. Exemple\nResponsable de l'atelier"
+            }
+          ],
+          "align": "right"
+        }
+      ]
+    }
+  ]
+}
